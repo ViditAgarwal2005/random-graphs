@@ -4,25 +4,36 @@ This project studies the structural evolution of Erdős–Rényi random graphs a
 
 The primary focus is on the phase transition occurring near:
 
-\[
+$$
 m = \frac{n}{2}
-\]
+$$
 
 where the size of the largest connected component changes dramatically from logarithmic growth to linear growth.
 
 We also analyze the connectivity threshold for random graphs with:
 
-\[
+$$
 m = c n \log n
-\]
+$$
 
 and experimentally verify the sharp threshold behavior around:
 
-\[
+$$
 c = \frac{1}{2}
-\]
+$$
 
 This project was completed as part of **CS648: Randomized Algorithms** at **IIT Kanpur**.
+
+---
+
+## Group Members
+
+| Name | Roll Number |
+|---|---|
+| **Challa Umesh Varun** | 230318 |
+| **Srijani Gadupudi** | 231033 |
+| **Vidit Agarwal** | 231148 |
+| **Satyam Gupta** | 218170942 |
 
 ---
 
@@ -36,9 +47,9 @@ We study the following questions:
 
 2. Why does a sudden “giant component” emerge near:
 
-\[
+$$
 m = \frac{n}{2}
-\]
+$$
 
 3. What is the asymptotic behavior of the largest component:
    - below the threshold,
@@ -55,21 +66,21 @@ We analyze these phenomena both theoretically and experimentally using the Erdő
 
 # Theoretical Guarantees
 
-Let \(G \sim G(n,p)\).
+Let G ~ G(n,p).
 
 ## Subcritical Regime
 
 For:
 
-\[
+$$
 p = \frac{1-\epsilon}{n}
-\]
+$$
 
 with high probability, **all connected components have size**:
 
-\[
+$$
 O(\log n)
-\]
+$$
 
 Thus before the critical threshold, all components remain small.
 
@@ -79,17 +90,17 @@ Thus before the critical threshold, all components remain small.
 
 For:
 
-\[
+$$
 p = \frac{1+\epsilon}{n}
-\]
+$$
 
 with high probability:
 - the graph contains a path of linear length,
 - and a connected component of size:
 
-\[
+$$
 \Omega(n)
-\]
+$$
 
 This corresponds to the emergence of the **giant connected component**.
 
@@ -99,9 +110,9 @@ This corresponds to the emergence of the **giant connected component**.
 
 Near:
 
-\[
+$$
 m = \frac{n}{2}
-\]
+$$
 
 the graph undergoes a sharp structural transition:
 - below the threshold: largest component is logarithmic,
@@ -115,33 +126,33 @@ As \(n\) increases, this transition becomes increasingly abrupt.
 
 For:
 
-\[
+$$
 m = c n \log n
-\]
+$$
 
 we prove:
 
 - if
 
-\[
+$$
 c < \frac{1}{2}
-\]
+$$
 
 then the graph is disconnected with high probability,
 
 - and if
 
-\[
+$$
 c > \frac{1}{2}
-\]
+$$
 
 then the graph is connected with high probability.
 
 Thus:
 
-\[
+$$
 m \approx \frac{1}{2} n \log n
-\]
+$$
 
 acts as the connectivity threshold.
 
@@ -153,23 +164,29 @@ The simulations experimentally validate the theoretical threshold phenomena in r
 
 ---
 
-# 1. Connectivity Threshold — \(m = c n \log n\)
+# 1. Connectivity Threshold — m = c n log n 
 
 We repeatedly added random edges until the graph became connected and recorded the value of:
 
-\[
+$$
 \frac{m}{n \log n}
-\]
+$$
 
 The distribution sharply concentrates around:
 
-\[
+$$
 \frac{1}{2}
-\]
+$$
 
 confirming the theoretical connectivity threshold.
 
-![Connectivity Threshold](results/connectivity_threshold/cnlogn_200000.png)
+<p align="center">
+  <img 
+    src="results/connectivity_threshold/cnlogn_200000.png"
+    alt="Connectivity Threshold"
+    width="700"
+  >
+</p>
 
 ---
 
@@ -195,13 +212,13 @@ The following experiment tracks the expected size of the largest connected compo
 
 As \(n\) grows larger, the transition near:
 
-\[
+$$
 m = \frac{n}{2}
-\]
+$$
 
 becomes significantly sharper.
 
-![Phase Transition](results/phase_transition/n_by_2_transitions.png)
+![Phase Transition](results/phase_transition/phase_transition_full.png)
 
 ---
 
@@ -220,17 +237,3 @@ The comparison plots below illustrate the drastic change in scaling behavior acr
 ## Supercritical Regime (\(m > n/2\))
 
 ![Supercritical Comparison](results/logarithmic_vs_linear_growth/supercritical_comparison.png)
-
----
-
-# Repository Structure
-
-```text
-report/
-    Final project report with proofs and analysis
-
-notebooks/
-    Jupyter notebooks used for simulations and experiments
-
-results/
-    Experimental plots and generated figures
