@@ -230,10 +230,10 @@ We experimentally verify the asymptotic growth behavior of the largest component
 
 The comparison plots below illustrate the drastic change in scaling behavior across the phase transition.
 
-## Subcritical Regime (\(m < n/2\))
+## Subcritical Regime \(m < n/2\)
 
 ![Subcritical Comparison](results/logarithmic_vs_linear_growth/subcritical_comparison.png)
 
-## Supercritical Regime (\(m > n/2\))
+## Supercritical Regime \(m > n/2\)
 
 ![Supercritical Comparison](results/logarithmic_vs_linear_growth/supercritical_comparison.png)
